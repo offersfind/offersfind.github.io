@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, plain legal memo
+   IDEA: a well-set printed policy sheet
+   PICTURE: none; the text is the object
+   COLOUR and TYPE: white, ink, ultramarine links; Spectral headings, Inter body
+   LAYOUT: one reading column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e8f0);--mut:light-dark(#555,#a9a8b8);--acc:light-dark(#1d2bd8,#9aa3ff);--rule:light-dark(#e3e3e8,#2a2b3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,72px) max(5vw,16px)}
+h1{font:500 clamp(32px,5vw,46px)/1.05 Spectral,Georgia,serif;margin:0 0 8px;text-wrap:balance}
+h2{font:500 24px/1.2 Spectral,Georgia,serif;margin:36px 0 8px;padding-top:24px;border-top:1px solid var(--rule)}
+.meta{color:var(--mut);font-size:15px;margin:0 0 28px}
+a{color:var(--acc)}ul{padding-left:1.2em}li{margin:4px 0}
+</style></head><body><main>
+<h1>Privacy Policy</h1>
+<p class="meta">Applies to the “auto post” publishing tool used by the Facebook pages <b>El rincon util</b> and <b>Offers find</b> and their Pinterest account. Effective December 6, 2026.</p>
+
+<p>We run a small personal tool that publishes our own product recommendations (photos, short descriptions and affiliate links to Walmart and CVS) to our own Facebook pages and our own Pinterest boards. It is not offered to other users.</p>
+
+<h2>Information we access</h2>
+<ul>
+<li>Our own Facebook page and Pinterest account access tokens, used only to create and schedule posts and Pins on our own pages and boards.</li>
+<li>The list of our own Pinterest boards, to choose where a Pin is saved.</li>
+<li>Public product information (name, price, rating, photo) from retailer websites.</li>
+</ul>
+<p>We do not collect, store or process personal data of other Facebook or Pinterest users, and we do not read other users' Pins, boards, messages or profiles.</p>
+
+<h2>How we use it</h2>
+<p>Only to publish and schedule our own content. We do not sell, rent or share any data with third parties, and we do not use it for advertising profiles.</p>
+
+<h2>Storage and security</h2>
+<p>Access tokens are stored only on our own computer, in protected system settings, and are never published or shared. They can be revoked at any time from the Facebook and Pinterest account settings.</p>
+
+<h2>Affiliate links</h2>
+<p>Our posts contain affiliate links (marked #ad). When you click one and buy something, we may earn a commission from the retailer at no extra cost to you. The retailer's own privacy policy applies on its website.</p>
+
+<h2>Data deletion</h2>
+<p>Because we keep no personal data about other people, there is nothing to delete. To ask a question or request removal of any content, send a message to either Facebook page above.</p>
+
+<h2>Changes</h2>
+<p>We will update this page if the tool changes how it uses data.</p>
+</main></body></html>
